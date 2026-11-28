@@ -7,4 +7,4 @@ Autor: **Cristian Ariel Galego**. Desarrollado con asistencia de Claude, el mode
 
 ## Diseño
 
-Esta rama (`diseno-fcn`) tiene el diseño del sitio nuevo de la Facultad. El diseño anterior quedó guardado en la etiqueta `respaldo-diseno-2026`.
+Esta rama (`diseno-fcn`) tiene el diseño del sitio nuevo de la Facultad. El diseño actual, el que está publicado, sigue en la rama `main` sin cambios.
